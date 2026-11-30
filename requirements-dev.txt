@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8
+pypdf>=4                   # tests read exported PDFs back
+hypothesis>=6.100          # property-based tests (tests/test_properties.py)
+# Optional: browser tests in tests/test_ui.py run when Playwright and Chrome are available.
+#   pip install playwright   (then set BHAI_CHROME to your Chrome, or: playwright install chromium)

@@ -55,7 +55,7 @@ Exports can use Letter or A4 paper, with optional scene numbers, title page and 
 ## Quick start: Windows
 
 1. **Python 3.10 or newer.** Get it from [python.org](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"** in the installer.
-2. **Get the code.** Click **Code → Download ZIP** on this page and unzip it, or run `git clone https://github.com/itsmsvhere21/BHAI.git`.
+2. **Get the code.** Click **Code → Download ZIP** on this page and unzip it, or run `git clone https://github.com/itsmsvhere/BHAI.git`.
 3. **Open the folder and double-click `start.bat`.**
    - The first run sets everything up, which takes about a minute.
    - Your browser then opens **http://127.0.0.1:8000**.
